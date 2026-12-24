@@ -1,0 +1,82 @@
+{
+ "v6-diag-A": {
+  "code_len": 2674,
+  "ro_len": 848,
+  "layout": {
+   ".text": 1747872,
+   ".text.entry": 1750087,
+   ".rodata": 2271292
+  },
+  "entries": {
+   "width_entry": 1750264,
+   "lookup_entry": 1750441,
+   "hook_lookup_cp": 1749942,
+   "fa_transform": 1749689,
+   "blob_start": 1750087
+  }
+ },
+ "v6-diag-B": {
+  "code_len": 2669,
+  "ro_len": 848,
+  "layout": {
+   ".text": 1747872,
+   ".text.entry": 1750087,
+   ".rodata": 2271292
+  },
+  "entries": {
+   "width_entry": 1750259,
+   "lookup_entry": 1750436,
+   "hook_lookup_cp": 1749942,
+   "fa_transform": 1749689,
+   "blob_start": 1750087
+  }
+ },
+ "v6-diag-C": {
+  "code_len": 2669,
+  "ro_len": 848,
+  "layout": {
+   ".text": 1747872,
+   ".text.entry": 1750087,
+   ".rodata": 2271292
+  },
+  "entries": {
+   "width_entry": 1750264,
+   "lookup_entry": 1750436,
+   "hook_lookup_cp": 1749942,
+   "fa_transform": 1749689,
+   "blob_start": 1750087
+  }
+ },
+ "v6-diag-D": {
+  "code_len": 2679,
+  "ro_len": 848,
+  "layout": {
+   ".text": 1747872,
+   ".text.entry": 1750087,
+   ".rodata": 2271292
+  },
+  "entries": {
+   "width_entry": 1750264,
+   "lookup_entry": 1750441,
+   "hook_lookup_cp": 1749942,
+   "fa_transform": 1749689,
+   "blob_start": 1750087
+  }
+ },
+ "v6-fix": {
+  "code_len": 2669,
+  "ro_len": 848,
+  "layout": {
+   ".text": 1747872,
+   ".text.entry": 1750087,
+   ".rodata": 2271292
+  },
+  "entries": {
+   "width_entry": 1750259,
+   "lookup_entry": 1750431,
+   "hook_lookup_cp": 1749942,
+   "fa_transform": 1749689,
+   "blob_start": 1750087
+  }
+ }
+}

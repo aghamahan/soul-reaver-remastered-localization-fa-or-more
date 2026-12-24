@@ -1,0 +1,15 @@
+# Never commit game data or credentials
+*.prx
+*.sprx
+*.elf
+*.pkg
+*.dds
+*.zip
+*.7z
+*.rar
+eboot.bin
+__pycache__/
+venv/
+.env
+*token*
+*secret*

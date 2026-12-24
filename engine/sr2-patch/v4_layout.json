@@ -1,0 +1,20 @@
+{
+ "code_len": 4107,
+ "ro_len": 1436,
+ "layout": {
+  ".text": 5779440,
+  ".text.entry": 5782789,
+  ".rodata": 6751360,
+  ".rodata.cst4": 6752784
+ },
+ "entries": {
+  "reader_entry": 5783500,
+  "width_entry": 5782961,
+  "lookup_entry": 5783133,
+  "fa_layout": 5781682,
+  "layout_entry": 5783344,
+  "fa_transform": 5781031,
+  "blob_start": 5782789,
+  "hook_lookup_full": 5781298
+ }
+}

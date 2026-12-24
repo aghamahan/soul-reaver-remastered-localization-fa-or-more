@@ -1,0 +1,23 @@
+{
+ "v22-settings-orig-menu": {
+  "code_len": 4384,
+  "ro_len": 1760,
+  "layout": {
+   ".text": 1747872,
+   ".text.entry": 1751523,
+   ".rodata": 2271292,
+   ".rodata.cst4": 2273036
+  },
+  "entries": {
+   "width_entry": 1751809,
+   "lookup_entry": 1751981,
+   "fa_layout": 1750434,
+   "hook_lookup_cp": 1749895,
+   "layout_entry": 1752100,
+   "fa_transform": 1749737,
+   "blob_start": 1751523,
+   "hook_lookup_full": 1750040,
+   "tramp_layout": 1752212
+  }
+ }
+}

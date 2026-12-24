@@ -1,0 +1,5 @@
+name: engine_reverse_multi_ai
+title: Engine Reverse + Multi-AI
+description: Reverse engineer and patch a game engine binary with differential diagnosis, one-variable builds proven on hardware, and parallel consultation of the connected Gemini, Groq and OpenRouter models whose claims are verified on the binary before shipping.
+category: Coding
+include_in_prompt: true

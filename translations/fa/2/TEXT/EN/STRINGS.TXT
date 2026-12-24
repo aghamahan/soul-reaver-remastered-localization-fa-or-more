@@ -1,0 +1,571 @@
+
+format memory card (ps2)
+reading memory card (ps2) in memory card slot 1
+back
+cancel
+choose a soul reaver 2 file to load
+choose a file to save your progress
+confirm
+continue
+controller
+create a new file
+creating save file
+demos
+do not remove memory card (ps2) from memory card slot 1
+done
+exit game
+formatting memory card (ps2)
+go back
+%s to exit
+please insert a memory card in memory card slot 1
+please insert a xxx with at least 50 free blocks in the upper xxx slot
+invalid xxx
+load failed
+load game
+loading
+music:
+new game
+no
+no memory card in memory card slot 1
+there are not enough free memory blocks. 50 empty blocks are required for saving.
+not enough free space
+ok
+options
+overwrite
+paused
+press start button
+format memory card (ps2). are you sure?
+overwrite previously saved game data on memory card in memory card slot 1?
+really quit game?
+quit game
+resume
+save failed
+save game
+game data saved
+saving game data
+save
+sound:
+start game
+start a new game
+please try again or insert new memory card (ps2)
+unformatted memory card (ps2).
+vibration off
+vibration off
+vibration off
+rumble off
+vibration on
+vibration on
+vibration on
+rumble on
+compass: on
+compass: off
+hints: on
+hints: off
+interaction hints: on
+interaction hints: off
+sound on
+sound off
+music on
+music off
+dark chronicle
+map
+screen position
+use left analog stick to|adjust screen position
+speech:
+loading game data
+a soul reaver 2 game save requires xx free memory card blocks
+make sure you have a memory card with xx free blocks inserted in memory card slot 1 if you wish to save your progress
+yes
+filter textures
+gamma
+sharpness
+volume
+fixed
+select this driver
+next driver
+select this resolution
+next resolution
+resolution
+current driver
+proposed driver
+current resolution
+proposed resolution
+width
+height
+bit depth
+select resolution
+select driver
+video configuration
+empty
+reset
+controller
+controller
+controller
+controller
+mouse
+keyboard
+control
+controller configuration
+controller configuration
+controller configuration
+controller configuration
+configure keyboard
+up
+down
+left
+right
+triangle
+x
+square
+circle
+front left top
+front left bottom
+front right top
+front right bottom
+i
+j
+start
+select
+forward
+back
+left
+right
+jump/swim
+devour soul
+aim/grapple
+action
+crouch
+sneak/face enemy
+pan left
+pan right
+start
+glyph menu
+zoom
+rotate camera left
+rotate camera right
+escape
+backspace
+tab
+enter
+l ctrl
+l shift
+r shift
+numpad *
+l alt
+space bar
+caps lock
+f1
+f2
+f3
+f4
+f5
+f6
+f7
+f8
+f9
+f10
+num lock
+scroll lock
+numpad 7
+numpad 8
+numpad 9
+numpad -
+numpad 4
+numpad 5
+numpad 6
+numpad +
+numpad 1
+numpad 2
+numpad 3
+numpad 0
+numpad .
+f11
+f12
+f13
+f14
+f15
+numpad =
+numpad enter
+r ctrl
+numpad ,
+numpad /
+sysrq
+r alt
+home
+up
+page up
+left
+right
+end
+down
+page down
+insert
+delete
+~
+graphics options
+sound options
+game options
+control options
+anisotropic filtering
+bilinear filtering
+trilinear filtering
+no filtering
+antialias enabled
+antialias disabled
+eax enabled
+eax disabled
+configure
+configure mouse
+configure keyboard
+configure controller
+configure controller
+configure controller
+configure controller
+press enter to change input
+button
+light attack
+heavy attack
+soul suck
+jump
+look around
+crouch
+block
+autoface
+glyph menu
+menu
+forward
+aim
+convert
+no convert
+yen
+mute
+calculator
+play/pause
+media stop
+volume down
+volume up
+web/home
+sysreq
+pause
+left windows
+right windows
+web search
+web favourites
+web refresh
+web stop
+web forward
+web back
+my computer
+mail
+media select
+This game requires DirectX8
+This game requires a DirectX8 capable graphics card. Your card or driver does not support DirectX8 3D Acceleration.
+Soul Reaver 2
+Soul Reaver 2 Error
+Soul Reaver 2 Setup Dialog
+Soul Reaver 2 Demo Setup Dialog
+Select Rendering Device
+Select Resolution and colordepth
+Triple buffering
+Sync to refresh
+Antialiasing (FSAA)
+Use Creative EAX techonolgy
+Low quality textures
+invert mouse on
+invert mouse off
+mouse sensitivity
+camera control on
+camera control off
+dummy hint
+@ACT5 را بفشار تا درگیر شوی
+@ACT1 یا @ACT3 را بفشار تا ببینی
+@ACT5 را بفشار تا خارج شوی
+@ACT6 را نگه دار تا تغذیه کنی
+@ACT4 را بفشار تا بپری
+@ACT9 + @ACT4 را نگه دار تا پرش بلند کنی
+بپر، سپس @ACT4 را نگه دار تا در هوا سر بخوری
+@ACTB را نگه دار تا خودکار روبه‌روی دشمن قرار بگیری
+@ACT5 یا @ACT7 را بفشار تا حمله کنی
+@ACTB + @ACT0 @ACT2 @ACT1 @ACT3 را بفشار، سپس @ACT4 را بفشار تا جاخالی بدهی
+سلامت باید کامل باشد
+دکمه‌ی @ACTC را بفشار
+@ACT5 را بفشار تا گذر کنی
+@ACT5 را بفشار تا باز کنی
+@ACT7 را نگه دار تا چنگ بزنی
+@ACT7 را رها کن تا پرتاب کنی
+@ACT5 را یک‌بار بفشار تا هل بدهی
+@ACT5 را نگه دار تا بگیری
+@ACT5 + @ACT0 @ACT2 @ACT1 @ACT3 را بفشار تا بکشی
+@ACT5 را بفشار تا برداری
+@ACT9 + @ACT5 را بفشار تا زمین بگذاری
+@ACT7 را نگه دار تا نشانه‌گیری خودکار کنی
+@ACTC را بفشار تا لغو کنی
+@ACT7 را نگه دار تا به سیخ بکشی
+@ACTB را نگه دار تا پنهانی حرکت کنی
+@ACT7 را نگه دار تا آتش بزنی
+@ACT9 + @ACT5 را بفشار تا برگردانی
+@ACT5 را بفشار تا به کار بیندازی
+@ACT5 را نگه دار تا به کار بیندازی
+@ACT9 + @ACT0 @ACT2 @ACT1 @ACT3 را بفشار تا بخزی
+@ACT9 + @ACTA + @ACT7 را بفشار تا دستی نشانه بگیری
+@ACT0 را بفشار تا از میان آن بگذری
+@ACT4 را بفشار تا روی دیوار بپری
+@ACT5 را بفشار تا رها کنی
+@ACT7 را بفشار تا شلیک کنی
+@ACT4 را بفشار تا شنا کنی و @ACT0@ACT1@ACT2@ACT3 را بفشار تا بچرخی
+@ACT9 + @ACT5 را نگه دار تا با شتاب پیش بروی
+@ACT4 را بفشار تا بالا بروی
+@ACT1، @ACT3 را بفشار تا انتخاب کنی
+@ACT5 را بفشار تا اجرا کنی
+@ACTB را نگه دار تا فرود را آهسته کنی
+@ACT9 را بفشار تا خم شوی
+@ACTD را بفشار تا دوربین را بچرخانی
+@ACTA را نگه دار تا به اطراف نگاه کنی
+باید در قلمرو مادی باشی
+باید در قلمرو ارواح باشی
+@ACT4 را یک‌بار بفشار تا سر بخوری
+@ACT5 را بفشار تا بازگردی
+@ACT9 + @ACT4 را نگه دار تا پرش بلند کنی
+به جلو راه برو تا از میان آن بگذری
+@ACTA را بفشار تا به اطراف نگاه کنی
+بارگذاری جریانی
+@ACT6 را دو بار بفشار تا سول ریور را فعال کنی
+@ACT5 را بفشار تا گذر کنی
+@ACT5 را بفشار تا بچرخانی
+@ACT5 + @ACT1 یا @ACT3 را نگه دار تا بچرخانی
+@ACT5 را بفشار تا شیء را قرار بدهی
+@ACT7 را رها کن تا شلیک کنی
+سول ریور را فعال کن|از منوی انتخاب
+با ریورِ روشن|@ACT5 را بفشار تا به تاریکی آغشته شود
+با ریورِ روشن|@ACT5 را بفشار تا باز کنی
+روی گذرگاه چرخان بایست
+با پرتابه‌ی ریورِ تاریکی|چشم نگهبان را کور کن
+با ریورِ روشن|@ACT5 را بفشار تا به نور آغشته شود
+اکنون ریورِ تاریکی را داری
+اکنون ریورِ نور را داری
+با ریورِ تاریکی|@ACT5 را بفشار تا فعالش کنی
+به قلمرو ارواح برو
+@ACT9 را نگه دار و @ACT4 را بفشار | تا از ستون بالا بروی
+با ریورِ نور|@ACT5 را بفشار تا در را باز کنی
+از ریورِ نور برای دیدن تاریکی|و فعال‌کردن اشیای جادویی استفاده کن
+@ACT8 را نگه دار تا دفاع کنی
+@ACT6 را دو بار بفشار تا ریور را روشن و خاموش کنی
+@ACT9 را نگه دار و @ACT4 را بفشار تا|از آب بیرون بپری
+@ACT5 را بفشار تا بازی را ذخیره کنی
+@ACT5 را بفشار تا کلید را برداری
+@ACT5 را بفشار تا در را با کلید باز کنی
+@ACTA و @ACT7 را نگه دار و با|a-pad چپ نشانه بگیر تا پرتابه شلیک کنی
+به هدف‌های معما پرتابه شلیک کن
+از @ACT1 و @ACT3 استفاده کن تا گذر را انتخاب کنی
+@ACTB را نگه دار تا مستقیم به بالا سر بخوری
+@ACT5 را بفشار تا نقشه را ببینی
+این شماره‌ی راهنمایی نامعتبر است
+controller disconnected. please reconnect your controller
+controller disconnected. please reconnect your controller
+controller disconnected. please reconnect your controller
+controller disconnected. please reconnect your controller
+%d%%%% done
+mono sound
+stereo sound
+a controller was removed
+or a xxx is being detected.
+demo
+time streaming device
+time streaming device
+sarafan stronghold
+janos audron's retreat
+light forge
+dark forge
+air forge
+fire forge
+southern lake
+pillars path
+the pillars
+subterranean ruins
+swamp
+uschtenheim
+save point 1
+save point 2
+save point 3
+save point 4
+save point 5
+english
+franAais
+italiano
+deutsch
+espaXol
+soul reaver 2 a
+soul reaver 2 b
+soul reaver 2 c
+soul reaver 2 d
+soul reaver 2 e
+prologue
+1 - arrival
+2 - the reaver convergence
+3 - the heart of darkness
+4 - the corruption of the pillars
+5 - the elder god
+6 - the vampire vorador
+7 - the elder's warning
+8 - history and destiny collide
+9 - time streaming
+10 - moebius's martyred spirit
+11 - ariel's lament
+12 - raziel defies the elder
+13 - the ruined aerie
+14 - the tenth guardian
+15 - the death of janos audron
+16 - the final transgression
+17 - cornered in the stronghold
+18 - vengeance
+19 - renunciation
+20 - full circle
+bonus materials
+the making of soul reaver 2
+blood omen 2 preview
+other eidos previews
+production
+voice sessions
+opening movie
+press
+thunderstrike
+project eden
+wave rally
+story
+character art
+environment art
+cinematic stills
+music:
+the team
+trailer
+magazine cover art
+interviews
+sr1 opening movie
+actor biographies
+session videos
+outtakes
+candid pictures
+concepts
+work in progress
+stills
+final movie
+raziel
+kain
+moebius
+janos audron
+vorador
+the elder god
+ariel
+enemies
+the chronoplast
+sarafan stronghold
+the lake
+the pillars of nosgoth
+the swamp
+the dark forge
+the light forge
+the mountains
+janos audron's retreat
+the air forge
+the fire forge
+blood omen music
+soul reaver 1 music
+soul reaver 2 music
+scene 1
+scene 2
+scene 3
+scene 4
+scene 5
+scene 6
+scene 7
+scene 8
+scene 9
+scene 10
+crystal dynamics
+soul reaver 2 team
+model
+textures
+final in-game
+sr1 raziel vs sr2 raziel
+bonus materials unlocked
+bonus materials code @ACT1@ACT7@ACT3@ACT7@ACT2@ACT6@ACT4
+locked
+underworld
+drowned abbey
+sunlight glyph
+ruined city
+the city
+pillars
+cathedral
+spectral underworld
+necropolis
+theme: ariel's lament
+pillars
+light forge
+sarafan stronghold
+dark forge
+overland
+the elder god
+janos' retreat
+history of nosgoth
+historical timeline
+voice talent
+promotional materials
+the cast
+photo gallery
+advertising
+credits
+special thanks
+production process
+storyboards
+rendered art
+outtakes 1
+outtakes 2
+outtakes 3
+prologue
+time streaming
+raziel defies the elder
+the vampire vorador
+the ruined aerie
+the tenth guardian
+kain montage
+moebius montage
+elder god montage
+3d render
+concepts and stills
+goal
+raziel
+left, right to view regions
+???
+language options
+on
+off
+compass:
+hints:
+game option 3
+game option 4
+game option 5
+game option 6
+subtitles:
+language:
+english
+german
+french
+italian
+spanish
+japanese
+russian
+sensitivity:
+invert vertical:
+invert horizontal:
+control option 4
+control option 5
+control option 6
+Reset Camera
+Reset Settings
+Hide UI
+Back
+Rotation
+Field of View
+quit to launcher
+Hold to skip

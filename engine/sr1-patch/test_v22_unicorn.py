@@ -1,0 +1,202 @@
+#!/usr/bin/env python3
+"""Offline Unicorn test v8 center-fix: PH0=X, PH1=R, stack=RW.
+
+tramp_layout (original layout) is intercepted at its cave address:
+args are recorded and it returns 1, so fa_layout/layout_entry logic
+(wrap, visual order, y steps, passthrough) is tested exactly without
+the game's vtable globals. Centering itself is the original layout's
+x+(512-linewidth)/2 on the exact PUA width, asserted from recorded
+visual strings + lookup advances.
+"""
+import json, pathlib, struct
+from unicorn import (Uc, UC_ARCH_X86, UC_MODE_64, UC_PROT_EXEC,
+                     UC_PROT_READ, UC_PROT_WRITE, UC_HOOK_CODE)
+from unicorn.x86_const import (UC_X86_REG_RSP, UC_X86_REG_RDI, UC_X86_REG_RSI,
+    UC_X86_REG_RDX, UC_X86_REG_RCX, UC_X86_REG_R8, UC_X86_REG_RAX,
+    UC_X86_REG_RIP, UC_X86_REG_XMM0, UC_X86_REG_XMM1, UC_X86_REG_XMM2,
+    UC_X86_REG_XMM3)
+ENG = pathlib.Path(__file__).resolve().parent.parent
+LAY = json.loads((ENG / 'patch/v15_layout.json').read_text())
+E = LAY['v15-settings-menu-og']['entries']
+STACK, SENT, IN, BUF = 0x70000000, 0x60000000, 0x70008000, 0x70009000
+
+d = (ENG / 'sr1-v22-settings-orig-menu.prx').read_bytes()
+uc = Uc(UC_ARCH_X86, UC_MODE_64)
+uc.mem_map(0, 0x1ac000, UC_PROT_EXEC)
+uc.mem_write(0, d[0x4000:0x4000 + 0x1ac000])
+uc.mem_map(0x1ac000, 0x80000, UC_PROT_READ)
+uc.mem_write(0x1ac000, d[0x1b0000:0x1b0000 + 0x80000])
+uc.mem_map(STACK, 0x10000, UC_PROT_READ | UC_PROT_WRITE)
+uc.mem_map(SENT, 0x1000, UC_PROT_EXEC)
+
+tramp_calls = []
+def on_tramp(uc, address, size, data):
+    rsp = uc.reg_read(UC_X86_REG_RSP)
+    ret, = struct.unpack('<Q', bytes(uc.mem_read(rsp, 8)))
+    rdi = uc.reg_read(UC_X86_REG_RDI)
+    s = b''
+    if rdi:
+        s = bytes(uc.mem_read(rdi, 1024)).split(b'\0')[0]
+    def f(reg):
+        return struct.unpack('<f', struct.pack('<Q', uc.reg_read(reg))[:4])[0]
+    tramp_calls.append(dict(s=s.decode('utf-8', 'replace'),
+        flag=uc.reg_read(UC_X86_REG_RSI) & 0xffffffff,
+        color=uc.reg_read(UC_X86_REG_RDX) & 0xffffffff,
+        x=f(UC_X86_REG_XMM0), y=f(UC_X86_REG_XMM1),
+        scale=f(UC_X86_REG_XMM2), maxw=f(UC_X86_REG_XMM3)))
+    uc.reg_write(UC_X86_REG_RAX, 1)
+    uc.reg_write(UC_X86_REG_RSP, rsp + 8)
+    uc.reg_write(UC_X86_REG_RIP, ret)
+uc.hook_add(UC_HOOK_CODE, on_tramp, begin=E['tramp_layout'],
+            end=E['tramp_layout'])
+TRAMP_DRAW = E['tramp_layout'] + 11
+uc.hook_add(UC_HOOK_CODE, on_tramp, begin=TRAMP_DRAW, end=TRAMP_DRAW)
+
+def call(addr, rdi=0, rsi=0, rdx=0, rcx=0, r8=0, xmm=(0, 0, 0, 0)):
+    rsp = STACK + 0x7000
+    uc.mem_write(rsp, struct.pack('<Q', SENT))
+    for reg, val in [(UC_X86_REG_RSP, rsp), (UC_X86_REG_RDI, rdi),
+                     (UC_X86_REG_RSI, rsi), (UC_X86_REG_RDX, rdx),
+                     (UC_X86_REG_RCX, rcx), (UC_X86_REG_R8, r8)]:
+        uc.reg_write(reg, val)
+    for reg, val in zip([UC_X86_REG_XMM0, UC_X86_REG_XMM1,
+                         UC_X86_REG_XMM2, UC_X86_REG_XMM3], xmm):
+        uc.reg_write(reg, struct.unpack('<Q', struct.pack('<fI', val, 0))[0])
+    uc.emu_start(addr, SENT, count=2000000)
+    assert uc.reg_read(UC_X86_REG_RSP) == rsp + 8, 'rsp not restored'
+    rax = uc.reg_read(UC_X86_REG_RAX) & 0xffffffff
+    return rax - 2**32 if rax >= 2**31 else rax
+
+def put(s):
+    uc.mem_write(IN, s.encode() + b'\0'); return IN
+
+LAYERS, COUNT = STACK + 0x6000, STACK + 0x6100
+def lookup(cp, cls):
+    uc.mem_write(LAYERS, b'\xee' * 16); uc.mem_write(COUNT, struct.pack('<i', -7))
+    adv = call(E['hook_lookup_full'], cp, cls, LAYERS, COUNT)
+    layer = struct.unpack('<4i', bytes(uc.mem_read(LAYERS, 16)))
+    count, = struct.unpack('<i', bytes(uc.mem_read(COUNT, 4)))
+    return adv, layer, count
+
+# logical Persian advances (layout measuring original string)
+for cp, cls, want in [(0x633, 1, 19), (0x644, 1, 10), (0x627, 1, 6),
+                      (0x645, 1, 12)]:
+    adv, layer, count = lookup(cp, cls)
+    assert adv == want and count == 1, (hex(cp), cls, adv, layer, count)
+    assert layer[3] == 0
+adv, layer, count = lookup(0x60C, 1); assert (adv, count) == (4, 0)
+adv, layer, count = lookup(0x200C, 1); assert (adv, count) == (0, 0)
+assert lookup(ord('A'), 1)[0] == -1
+print('logical Persian/punct/ZWNJ lookup advances OK')
+
+# v22 prediction: menu class15 lookup fully original (-1)
+for cp in [ord('S'),ord('e'),ord('t'),0x633,0xE000,0xE050]:
+    assert lookup(cp,15)[0]==-1,(hex(cp),lookup(cp,15))
+print('v22 menu lookup passthrough OK')
+# PUA regression: serif forms advance>0
+for cls in (1,):
+    for pua in range(0xE000, 0xE000 + 161):
+        adv, layer, count = lookup(pua, cls)
+        assert adv > 0 and count in (0, 1), (hex(pua), cls, adv)
+print('PUA advances regression OK')
+
+def visual_width(s, cls=1):
+    return sum(lookup(ord(c), cls)[0] if ord(c) >= 0xE000 else
+               {32: 6, 44: 4, 46: 4}.get(ord(c), 8) for c in s)
+
+# centered subtitle from Mahan photo: one line, exact center
+tramp_calls.clear()
+line = 'اما این توان‌فرساست، ابتدا باید نیرویت کاملاً بازگردد.'
+n = call(E['fa_layout'], put(line), 2, 0x1234, xmm=(0, 100, 0.58, 460))
+assert n == 1 and len(tramp_calls) == 1, (n, tramp_calls)
+c = tramp_calls[0]
+assert c['flag'] == 2 and c['color'] == 0x1234 and c['x'] == 0
+assert abs(c['y'] - 100) < 0.01 and abs(c['scale'] - 0.58) < 0.001
+assert c['maxw'] == 4096
+w = visual_width(c['s']) * 0.58
+print('photo line visual width', round(w, 1),
+      'centered start', round((512 - w) / 2, 1), 'end', round((512 + w) / 2, 1))
+assert 0 < (512 - w) / 2 and (512 + w) / 2 < 512
+assert any(0xE000 <= ord(ch) < 0xE200 for ch in c['s'])
+
+# wrap: long logical line, lines stay in logical order, y steps 20*scale
+tramp_calls.clear()
+long_line = ' '.join(['خدای کهن'] * 12)
+n = call(E['fa_layout'], put(long_line), 2, 0, xmm=(0, 50, 0.58, 200))
+assert n >= 2 and len(tramp_calls) == n, (n, tramp_calls)
+for i, c in enumerate(tramp_calls):
+    assert abs(c['y'] - (50 + i * 20 * 0.58)) < 0.01, c
+    assert visual_width(c['s']) * 0.58 <= 200.5, (i, visual_width(c['s']))
+print('wrap OK lines', n, 'widths',
+      [round(visual_width(c['s']) * 0.58, 1) for c in tramp_calls])
+
+# explicit newline + vertical-center flag bit2
+tramp_calls.clear()
+n = call(E['fa_layout'], put('سلام\nخدای کهن'), 2 | 4, 0,
+         xmm=(0, 100, 0.5, 460))
+assert n == 2 and len(tramp_calls) == 2
+assert abs(tramp_calls[0]['y'] - 105) < 0.01, tramp_calls
+assert abs(tramp_calls[1]['y'] - 115) < 0.01, tramp_calls
+print('newline + vertical flag OK', [c['y'] for c in tramp_calls])
+
+# passthrough decisions inside fa_layout
+tramp_calls.clear()
+assert call(E['fa_layout'], put('سلام'), 0, 0, xmm=(0, 0, 0.58, 460)) == -1
+assert call(E['fa_layout'], put('Hello'), 2, 0, xmm=(0, 0, 0.58, 460)) == -1
+assert not tramp_calls
+print('fa_layout passthrough decisions OK')
+
+# layout_entry: handled centered Persian
+tramp_calls.clear()
+n = call(E['layout_entry'], put('به یاری آن‌ها می‌توانی ماده گرد آوری'),
+         2, 0x77, xmm=(0, 90, 0.58, 460))
+assert n == 1 and len(tramp_calls) == 1 and tramp_calls[0]['color'] == 0x77
+w = visual_width(tramp_calls[0]['s']) * 0.58
+print('layout_entry handled, width', round(w, 1),
+      'start', round((512 - w) / 2, 1))
+
+# layout_entry: passthrough args restored exactly (English + non-center)
+for s, flag in [('Hello world', 2), ('سلام', 0x20)]:
+    tramp_calls.clear()
+    n = call(E['layout_entry'], put(s), flag, 0x55, xmm=(10, 20, 0.5, 300))
+    assert n == 1 and len(tramp_calls) == 1, (s, n, tramp_calls)
+    c = tramp_calls[0]
+    assert c['s'] == s and c['flag'] == flag and c['color'] == 0x55, c
+    assert (c['x'], c['y'], c['maxw']) == (10, 20, 300), c
+    assert abs(c['scale'] - 0.5) < 0.001
+print('layout_entry passthrough args exact OK')
+
+# layout_entry NULL -> original (intercepted tramp) with rdi=0
+tramp_calls.clear()
+n = call(E['layout_entry'], 0, 2, 0, xmm=(0, 0, 0.58, 460))
+assert len(tramp_calls) == 1 and tramp_calls[0]['s'] == ''
+print('layout_entry NULL passthrough OK')
+
+# v11 crash + v14 HD-flag regression: Persian draw flag 0 scale>=0.45
+# must reach original draw with PUA string, flag 0x42, x=0,
+# scale*1.25. v11 clobbered rax (string ptr) with 0x3fa00000 (1.25f).
+tramp_calls.clear()
+call(E['blob_start'], put('تنظیمات'), 0, 0x99, rcx=0x200, xmm=(15, 40, 0.75, 0))
+assert len(tramp_calls) == 1, tramp_calls
+c = tramp_calls[0]
+assert c['flag'] == 0x42 and c['x'] == 0 and abs(c['scale'] - 0.9375) < 0.001, c
+assert any(0xE000 <= ord(ch) < 0xE200 for ch in c['s']), c
+print('settings draw center+HD flag regression OK', c)
+# small Persian hint unchanged; English unchanged
+for s_in, flag, scale in [('سلام', 0, 0.3), ('Settings', 0, 0.75)]:
+    tramp_calls.clear()
+    call(E['blob_start'], put(s_in), flag, 0x99, xmm=(15, 40, scale, 0))
+    c = tramp_calls[0]
+    assert c['flag'] == 0 and c['x'] == 15 and abs(c['scale'] - scale) < 0.001, c
+print('draw passthrough small/English OK')
+# v15: press/tutorial (ecx=0) must NOT get HD flag 0x42
+tramp_calls.clear()
+call(E['blob_start'], put('فشار دهید'), 0, 0x99, rcx=0, xmm=(15, 40, 0.75, 0))
+c = tramp_calls[0]
+assert c['flag'] == 2 and c['x'] == 0, c
+print('press/tutorial no-HD regression OK', c)
+
+# draw/measure NULL guards regression
+assert call(E['blob_start'], 0, 2) == 0
+assert call(E['width_entry'], 0, 2) == 0
+print('UNICORN V22 ALL OK (PH0=X PH1=R stack=RW)')

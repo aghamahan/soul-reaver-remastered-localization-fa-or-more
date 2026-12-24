@@ -1,0 +1,16 @@
+{
+ "code_len": 2455,
+ "ro_len": 848,
+ "layout": {
+  ".text": 1747872,
+  ".text.entry": 1750047,
+  ".rodata": 2271292
+ },
+ "entries": {
+  "width_entry": 1750160,
+  "lookup_entry": 1750270,
+  "hook_lookup_cp": 1749915,
+  "fa_transform": 1749689,
+  "blob_start": 1750047
+ }
+}

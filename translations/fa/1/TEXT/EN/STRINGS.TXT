@@ -1,0 +1,411 @@
+
+format memory card
+reading memory card in memory card slot 1
+back
+cancel
+choose a legacy of kain: soul reaver file to load
+choose a file to save your progress
+confirm
+continue
+controller
+create a new file
+creating save file
+demos
+do not remove memory card from memory card slot 1
+done
+exit game
+formatting memory card
+go back
+please insert a memory card in memory card slot 1
+please insert a memory card with at least 3 free blocks in memory card slot 1
+invalid memory card
+load failed
+load game
+loading game data
+music:
+new game
+no
+no memory card present
+memory card is full
+not enough free blocks
+ok
+options
+overwrite
+paused
+Press
+do you want to format it?
+overwrite previously saved game data on memory card in memory card slot 1?
+really quit game?
+quit game
+resume
+save failed
+save game
+game data saved
+saving game data
+sound:
+start game
+start a new game
+please try again or insert new memory card
+unformatted memory card
+vibration off
+vibration off
+vibration off
+rumble off
+vibration on
+vibration on
+vibration on
+rumble on
+speech:
+a legacy of kain: soul reaver game save requires 3 free memory card blocks
+make sure you have a memory card with 3 free blocks inserted in memory card slot 1 if you wish to save your progress
+yes
+filter textures
+gamma
+fixed
+select this driver
+next driver
+select this resolution
+next resolution
+current driver
+proposed driver
+current resolution
+proposed resolution
+width
+height
+bit depth
+select resolution
+select driver
+video configuration
+empty
+reset
+controller
+controller
+controller
+controller
+keyboard
+control
+controller configuration
+controller configuration
+controller configuration
+controller configuration
+configure keyboard
+up
+down
+left
+right
+triangle
+x
+square
+circle
+front left top
+front left bottom
+front right top
+front right bottom
+i
+j
+start
+select
+forward
+back
+left
+right
+jump/swim
+devour soul
+aim/grapple
+action
+crouch
+sneak/face enemy
+map screen
+look around
+start
+glyph menu
+zoom
+escape
+backspace
+tab
+enter
+l ctrl
+l shift
+r shift
+numpad *
+l alt
+space bar
+caps lock
+f1
+f2
+f3
+f4
+f5
+f6
+f7
+f8
+f9
+f10
+num lock
+scroll lock
+numpad 7
+numpad 8
+numpad 9
+numpad -
+numpad 4
+numpad 5
+numpad 6
+numpad +
+numpad 1
+numpad 2
+numpad 3
+numpad 0
+numpad .
+f11
+f12
+f13
+f14
+f15
+numpad =
+numpad enter
+r ctrl
+numpad ,
+numpad /
+sysrq
+r alt
+home
+up
+page up
+left
+right
+end
+down
+page down
+insert
+delete
+~
+ 
+@ACT5 حمله کردن
+@ACT1 @ACT3 نگاه کردن
+@ACT5 برای خروج
+@ACT6 تغذیه کردن
+@ACT4 پرش کردن
+@ACT9 + @ACT4 نگه داشتن برای پرش بلند
+@ACT4 نگه داشتن برای پرواز
+@ACTB رویارویی خودکار
+@ACT5 حمله کردن
+@ACTB @ACT0 @ACT2 @ACT1 @ACT3 @ACT4 جاخالی دادن
+سلامت باید کامل باشد
+@ACTC فشار دهید
+@ACT5 گذار کردن
+@ACT5 باز کردن
+@ACT7 چنگ زدن
+@ACT7 پرتاب کردن
+@ACT5 هل دادن
+@ACT5 گرفتن
+@ACT5 @ACT0 @ACT2 @ACT1 @ACT3 کشیدن
+@ACT5 برداشتن
+@ACT9 + @ACT5 گذاشتن
+@ACT7 نشانه‌گیری خودکار
+@ACT9 لغو کردن
+@ACT7 سیخ کردن
+@ACTB آرام رفتن
+@ACT7 آتش زدن
+@ACT9 + @ACT5 برگرداندن
+@ACT5 به کار انداختن
+@ACT5 نگه داشتن و کار کردن
+@ACT9 @ACT0 @ACT2 @ACT1 @ACT3 خزیدن
+@ACT7 نشانه‌گیری دستی
+@ACT0 عبور کردن
+@ACT4 بالا رفتن
+@ACT5 رها کردن
+@ACT7 شلیک کردن
+@ACT4 شنا کردن
+@ACT9 + @ACT4 نگه داشتن برای شتاب
+فشردن شیء
+@ACT1 @ACT3 انتخاب کردن
+@ACT5 اجرای افسون
+@ACTB نگه داشتن برای کند کردن فرود
+@ACT9 خم شدن
+@ACTD چرخاندن دوربین
+@ACTA نگاه به اطراف
+باید در قلمرو مادی باشید
+باید در قلمرو ارواح باشید
+@ACT4 زدن برای پرواز
+@ACT5 بازگشت
+@ACT9 + @ACT4 نگه داشتن برای پرش بلند
+جلو رفتن برای عبور
+@ACTA نگاه به اطراف
+بارگذاری
+گذار به قلمرو ارواح
+راهنمای نامعتبر
+controller disconnected. please reconnect your controller
+controller disconnected. please reconnect your controller
+controller disconnected. please reconnect your controller
+controller disconnected. please reconnect your controller
+NOSGOTH
+Lore of Nosgoth
+Objective:
+@ACT8 Pure / Corrupt @ACTB
+Locked
+Underworld
+Underworld Exit
+Sanctuary
+Lake of the Dead
+Raziel's Stronghold
+Fire Glyph
+Necropolis
+Force Glyph
+Nupraptor's Retreat
+Stone Glyph
+Silenced Cathedral
+Sound Glyph
+Sarafan Tomb
+Drowned Abbey
+Human Citadel
+Water Glyph
+Sunlight Glyph
+Northern Wastes
+Ruined City
+Oracle's Cave
+Chronoplast
+Escape the Underworld
+Visit the Lake of the Dead
+Investigate your clan territory
+Traverse the Necropolis
+Defeat Melchiah
+Enter the Sanctuary of the Clans
+Search through the Silenced Cathedral
+Defeat Zephon
+Find the hidden tomb
+Defeat the Tomb Guardian
+Explore the Drowned Abbey
+Defeat Rahab
+Discover the Ruined City
+Defeat Dumah
+Venture into the Oracle's Cave
+Delve into the depths of the Chronoplast
+Defeat Kain
+COLLECTABLES
+Health Power-Ups Found
+Eldritch Energy Power-Ups Found
+game options
+sound options
+language options
+control options
+on
+off
+compass:
+hints:
+interaction hints:
+day/night cycle:
+game option 5
+game option 6
+subtitles:
+language:
+english
+german
+french
+italian
+spanish
+japanese
+russian
+sensitivity:
+invert vertical:
+invert horizontal:
+control option 4
+control option 5
+control option 6
+bonus material
+movie player
+gallery
+music player
+dark chronicle
+lost levels
+lore reader
+introduction
+staff credits
+underworld - suspenseful
+underworld - danger
+underworld - lieutenant
+underworld - spectral
+raziel's stronghold
+fire forge
+necropolis
+necropolis - puzzles
+necropolis - danger
+necrolis - combat
+necropolis - spectral
+city
+city - suspenseful
+city - danger
+city - combat
+cathedral
+cathedral - combat
+sound forge
+pillars' tomb - suspenseful
+pillars' tomb - danger
+pillars' tomb - combat
+sunlight forge
+sound glyph
+drowned abbey - suspenseful
+drowned abbey - combat
+ruined city - suspenseful
+ruined city - danger
+ruined city - combat
+lighthouse
+lighthouse - suspenseful
+lighthouse - combat
+turel encounter
+lost level 1
+lost level 2
+lost level 3
+lost level 4
+lost level 5
+lost level 6
+lost level 7
+lost level 8
+lost level 9
+lost level 10
+lost level 11
+lost level 12
+lost level 13
+lost level 14
+lost level 15
+lost level 16
+lost level 17
+Dark chronicle entry 1: text text text text. There's more text here to fill.
+dark chronicle entry 2: text text text text. There's more text here to fill.
+dark chronicle entry 3
+dark chronicle entry 4
+dark chronicle entry 5
+dark chronicle entry 6
+dark chronicle entry 7
+dark chronicle entry 8
+dark chronicle entry 9
+dark chronicle entry 10
+dark chronicle entry 11
+dark chronicle entry 12
+dark chronicle entry 13
+dark chronicle entry 14
+dark chronicle entry 15
+dark chronicle entry 16
+dark chronicle entry 17
+dark chronicle entry 18
+dark chronicle entry 19
+dark chronicle entry 20
+dark chronicle entry 21
+dark chronicle entry 22
+dark chronicle entry 23
+dark chronicle entry 24
+dark chronicle entry 25
+dark chronicle entry 26
+dark chronicle entry 27
+dark chronicle entry 28
+dark chronicle entry 29
+dark chronicle entry 30
+dark chronicle entry 31
+dark chronicle entry 32
+Reset Camera
+Reset Settings
+Hide UI
+Back
+Rotation
+Field of View
+quit to launcher
+Hold to skip

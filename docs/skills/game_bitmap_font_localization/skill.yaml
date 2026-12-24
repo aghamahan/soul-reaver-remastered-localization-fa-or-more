@@ -1,0 +1,8 @@
+name: game_bitmap_font_localization
+title: Game Bitmap Font Localization
+description: Localize a game into a right to left or otherwise unsupported script when its engine uses bitmap font atlases without text shaping, proving every glyph slot and any engine binary patch in game before a full package.
+category: Writing
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,52 @@
+{
+ "v7-diag-noop": {
+  "code_len": 2674,
+  "ro_len": 848,
+  "layout": {
+   ".text": 1747872,
+   ".text.entry": 1750087,
+   ".rodata": 2271292
+  },
+  "entries": {
+   "width_entry": 1750264,
+   "lookup_entry": 1750441,
+   "hook_lookup_cp": 1749942,
+   "fa_transform": 1749689,
+   "blob_start": 1750087
+  }
+ },
+ "v7-align-fix": {
+  "code_len": 2669,
+  "ro_len": 848,
+  "layout": {
+   ".text": 1747872,
+   ".text.entry": 1750087,
+   ".rodata": 2271292
+  },
+  "entries": {
+   "width_entry": 1750259,
+   "lookup_entry": 1750431,
+   "hook_lookup_cp": 1749942,
+   "fa_transform": 1749689,
+   "blob_start": 1750087
+  }
+ },
+ "v7-align-fix-atlasTTF": {
+  "code_len": 2980,
+  "ro_len": 5188,
+  "layout": {
+   ".text": 1747872,
+   ".text.entry": 1750359,
+   ".rodata": 2271312
+  },
+  "entries": {
+   "MENU_CAVE_QUADS": 2271440,
+   "width_entry": 1750531,
+   "lookup_entry": 1750703,
+   "hook_lookup_cp": 1749942,
+   "fa_transform": 1749689,
+   "blob_start": 1750359,
+   "hook_lookup_full": 1750087
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "v14-settings-hd-flag": {
+  "code_len": 4580,
+  "ro_len": 5428,
+  "layout": {
+   ".text": 1747872,
+   ".text.entry": 1751745,
+   ".rodata": 2271312,
+   ".rodata.cst4": 2276704
+  },
+  "entries": {
+   "MENU_CAVE_QUADS": 2271664,
+   "width_entry": 1752005,
+   "lookup_entry": 1752177,
+   "fa_layout": 1750656,
+   "hook_lookup_cp": 1749895,
+   "layout_entry": 1752296,
+   "fa_transform": 1749737,
+   "blob_start": 1751745,
+   "hook_lookup_full": 1750040,
+   "tramp_layout": 1752408
+  }
+ }
+}

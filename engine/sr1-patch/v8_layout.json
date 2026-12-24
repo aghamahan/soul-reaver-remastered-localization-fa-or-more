@@ -1,0 +1,24 @@
+{
+ "v8-center-fix": {
+  "code_len": 4667,
+  "ro_len": 5432,
+  "layout": {
+   ".text": 1747872,
+   ".text.entry": 1751920,
+   ".rodata": 2271312,
+   ".rodata.cst4": 2276704
+  },
+  "entries": {
+   "MENU_CAVE_QUADS": 2271664,
+   "width_entry": 1752092,
+   "lookup_entry": 1752264,
+   "fa_layout": 1750702,
+   "hook_lookup_cp": 1749895,
+   "layout_entry": 1752383,
+   "fa_transform": 1749737,
+   "blob_start": 1751920,
+   "hook_lookup_full": 1750040,
+   "tramp_layout": 1752495
+  }
+ }
+}
